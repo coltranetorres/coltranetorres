@@ -14,4 +14,3 @@
 
 ### 📚 Current Readings
 * *The Manager's Path* by Camille Fournier
-* *Why Nations Fail* by Daron Acemoglu, James A. Robinson
