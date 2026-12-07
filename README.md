@@ -9,8 +9,6 @@
 ### 🛠️ Active Side Projects
 
 * 🔎 **AI Research Mini Sprints** 
-    
-* 🏎️ **AI/ML/Stats x F1** 
 
 ### 📚 Current Readings
 * *The Manager's Path* by Camille Fournier
